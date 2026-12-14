@@ -79,4 +79,127 @@
     "tanim": "Web sayfasının görünümünü düzenler.",
     "ornek": "Yazı rengini CSS ile değiştirebiliriz."
   }
+  ,
+  {
+    "id": 11,
+    "terim": "Semantik Etiket",
+    "ingilizce": "Semantic Tag",
+    "hafta": 5,
+    "tanim": "Sayfanın bölümlerini anlamlı şekilde tanımlayan HTML etiketleridir.",
+    "ornek": "header ve footer semantik etiketlerdir."
+  },
+  {
+    "id": 12,
+    "terim": "Flexbox",
+    "ingilizce": "Flexbox",
+    "hafta": 5,
+    "tanim": "Elemanları düzenli hizalamaya yarayan CSS yapısıdır.",
+    "ornek": "Butonları yan yana dizmek için kullanılır."
+  },
+  {
+    "id": 13,
+    "terim": "Grid",
+    "ingilizce": "CSS Grid",
+    "hafta": 5,
+    "tanim": "Sayfadaki elemanları satır ve sütunlara yerleştirmeyi sağlar.",
+    "ornek": "Kartları düzenli göstermek için kullanılabilir."
+  },
+  {
+    "id": 14,
+    "terim": "Responsive Tasarım",
+    "ingilizce": "Responsive Design",
+    "hafta": 6,
+    "tanim": "Sitenin farklı ekranlarda düzgün görünmesini sağlar.",
+    "ornek": "Telefon ve bilgisayarda uyumlu görünmesi."
+  },
+  {
+    "id": 15,
+    "terim": "Mobil Öncelikli Tasarım",
+    "ingilizce": "Mobile First",
+    "hafta": 6,
+    "tanim": "Tasarımın önce telefon ekranına göre yapılmasıdır.",
+    "ornek": "Önce mobil görünümü hazırlamak."
+  },
+  {
+    "id": 16,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri saklamak ve taşımak için kullanılan formattır.",
+    "ornek": "API verileri çoğunlukla JSON olarak gelir."
+  },
+  {
+    "id": 17,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "Uygulamaların birbiriyle iletişim kurmasını sağlar.",
+    "ornek": "Hava durumu bilgisi bir API'den alınabilir."
+  },
+  {
+    "id": 18,
+    "terim": "Fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript ile veri çekmek için kullanılır.",
+    "ornek": "JSON dosyası fetch ile okunabilir."
+  },
+  {
+    "id": 19,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Asenkron işlemlerin sonucunu temsil eder.",
+    "ornek": "Bir veri gelene kadar bekleme işlemi."
+  },
+  {
+    "id": 20,
+    "terim": "React",
+    "ingilizce": "React",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzü geliştirmek için kullanılan kütüphanedir.",
+    "ornek": "Birçok modern web sitesi React kullanır."
+  }
+  ,
+  {
+    "id": 21,
+    "terim": "SSR",
+    "ingilizce": "Server Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın sunucuda hazırlanıp kullanıcıya gönderilmesidir.",
+    "ornek": "Site açılır açılmaz içerik görünür."
+  },
+  {
+    "id": 22,
+    "terim": "CSR",
+    "ingilizce": "Client Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın tarayıcıda oluşturulmasıdır.",
+    "ornek": "İçerik JavaScript çalıştıktan sonra gelir."
+  },
+  {
+    "id": 23,
+    "terim": "Next.js",
+    "ingilizce": "Next.js",
+    "hafta": 10,
+    "tanim": "React ile kullanılan bir frameworktür.",
+    "ornek": "Modern web uygulamalarında kullanılabilir."
+  },
+  {
+    "id": 24,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript'in sunucu tarafında çalışmasını sağlar.",
+    "ornek": "Backend geliştirmek için kullanılabilir."
+  },
+  {
+    "id": 25,
+    "terim": "Express",
+    "ingilizce": "Express.js",
+    "hafta": 11,
+    "tanim": "Node.js üzerinde çalışan bir web çatısıdır.",
+    "ornek": "API geliştirmeyi kolaylaştırır."
+  }
+]
 ]
