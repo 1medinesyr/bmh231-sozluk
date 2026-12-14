@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Web sitesi isimlerini IP adreslerine çeviren sistemdir.",
+    "ornek": "Google'a girmek istediğimizde DNS kullanılır."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucu arasındaki veri iletişimini sağlar.",
+    "ornek": "Bir web sitesi açarken HTTP isteği gönderilir."
+  },
+  {
+    "id": 3,
+    "terim": "HTTPS",
+    "ingilizce": "HyperText Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "HTTP'nin güvenli halidir.",
+    "ornek": "Banka sitelerinde HTTPS kullanılır."
+  },
+  {
+    "id": 4,
+    "terim": "Durum Kodu",
+    "ingilizce": "Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun isteğe verdiği cevap kodudur.",
+    "ornek": "404 kodu sayfanın bulunamadığını gösterir."
+  },
+  {
+    "id": 5,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Kod değişikliklerini takip etmeye yarar.",
+    "ornek": "Yaptığımız değişiklikleri commit ederiz."
+  },
+  {
+    "id": 6,
+    "terim": "GitHub",
+    "ingilizce": "GitHub",
+    "hafta": 4,
+    "tanim": "Projelerin internet üzerinde saklandığı platformdur.",
+    "ornek": "Ödevimizi GitHub'a yükleriz."
+  },
+  {
+    "id": 7,
+    "terim": "Repository",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Projeye ait dosyaların bulunduğu yerdir.",
+    "ornek": "bmh231-sozluk bir repodur."
+  },
+  {
+    "id": 8,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Yapılan değişiklikleri kaydetme işlemidir.",
+    "ornek": "Dosya ekledikten sonra commit yapılır."
+  },
+  {
+    "id": 9,
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
+    "hafta": 5,
+    "tanim": "Web sayfasının iskeletini oluşturur.",
+    "ornek": "Başlık ve paragraflar HTML ile yazılır."
+  },
+  {
+    "id": 10,
+    "terim": "CSS",
+    "ingilizce": "Cascading Style Sheets",
+    "hafta": 5,
+    "tanim": "Web sayfasının görünümünü düzenler.",
+    "ornek": "Yazı rengini CSS ile değiştirebiliriz."
+  }
+]
