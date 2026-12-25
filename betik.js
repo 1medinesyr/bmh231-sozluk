@@ -69,4 +69,28 @@ arama.addEventListener("input", function() {
     document.getElementById("durum").textContent =
         sonuc.length + " kavram gösteriliyor";
 });
+let seciliHafta = null;
+
+const dugmeler = document.querySelectorAll(".araclar button");
+
+dugmeler.forEach(function(dugme) {
+    dugme.addEventListener("click", function() {
+        const yazi = dugme.textContent.trim();
+
+        if (yazi === "Tümü") {
+            seciliHafta = null;
+        } else {
+            seciliHafta = Number(yazi.replace("Hafta ", ""));
+        }
+
+        const sonuc = kavramlar.filter(function(kavram) {
+            return seciliHafta === null || kavram.hafta === seciliHafta;
+        });
+
+        kartlariCiz(sonuc);
+
+        document.getElementById("durum").textContent =
+            sonuc.length + " kavram gösteriliyor";
+    });
+});
 kavramlariYukle();
