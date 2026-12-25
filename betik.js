@@ -18,6 +18,7 @@ async function kavramlariYukle() {
     } catch (hata) {
         durum.textContent = "Kavramlar yüklenemedi.";
         console.error(hata);
+        
     }
 } 
 function kartlariCiz(liste) {
@@ -55,7 +56,7 @@ function kartlariCiz(liste) {
     });
 }
 const arama = document.getElementById("arama");
-const dugmeler = document.querySelectorAll(".araclar button");
+const dugmeler = document.querySelectorAll(".araclar button:not(#tema)");
 
 let seciliHafta = null;
 
