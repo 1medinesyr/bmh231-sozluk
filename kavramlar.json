@@ -200,5 +200,45 @@
     "hafta": 11,
     "tanim": "Node.js üzerinde çalışan bir web çatısıdır.",
     "ornek": "API geliştirmeyi kolaylaştırır."
-  }
+  },
+  {
+  "id": 26,
+  "terim": "DOM",
+  "ingilizce": "Document Object Model",
+  "hafta": 6,
+  "tanim": "JavaScript ile HTML elemanlarına ulaşmamızı sağlar.",
+  "ornek": "Bir yazıyı JavaScript ile değiştirmek."
+},
+{
+  "id": 27,
+  "terim": "Event Listener",
+  "ingilizce": "Event Listener",
+  "hafta": 6,
+  "tanim": "Kullanıcının yaptığı işlemleri takip eder.",
+  "ornek": "Butona basılınca bir işlem yapılması."
+},
+{
+  "id": 28,
+  "terim": "Async/Await",
+  "ingilizce": "Async/Await",
+  "hafta": 7,
+  "tanim": "Asenkron işlemleri daha kolay yazmamızı sağlar.",
+  "ornek": "Veri gelene kadar await ile beklemek."
+},
+{
+  "id": 29,
+  "terim": "Vue",
+  "ingilizce": "Vue.js",
+  "hafta": 9,
+  "tanim": "Web arayüzleri hazırlamak için kullanılan bir JavaScript çatısıdır.",
+  "ornek": "Etkileşimli bir web sayfası hazırlamak."
+},
+{
+  "id": 30,
+  "terim": "Middleware",
+  "ingilizce": "Middleware",
+  "hafta": 11,
+  "tanim": "İstek ile cevap arasında çalışan ara yazılımdır.",
+  "ornek": "Kullanıcının giriş yapıp yapmadığını kontrol etmek."
+}
 ]
