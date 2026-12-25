@@ -54,5 +54,19 @@ function kartlariCiz(liste) {
         alan.appendChild(kart);
     });
 }
+const arama = document.getElementById("arama");
 
+arama.addEventListener("input", function() {
+    const aranan = arama.value.toLocaleLowerCase("tr");
+
+    const sonuc = kavramlar.filter(function(kavram) {
+        return kavram.terim.toLocaleLowerCase("tr").includes(aranan) ||
+               kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+    });
+
+    kartlariCiz(sonuc);
+
+    document.getElementById("durum").textContent =
+        sonuc.length + " kavram gösteriliyor";
+});
 kavramlariYukle();
