@@ -55,23 +55,36 @@ function kartlariCiz(liste) {
     });
 }
 const arama = document.getElementById("arama");
+const dugmeler = document.querySelectorAll(".araclar button");
 
-arama.addEventListener("input", function() {
+let seciliHafta = null;
+
+function filtrele() {
     const aranan = arama.value.toLocaleLowerCase("tr");
 
     const sonuc = kavramlar.filter(function(kavram) {
-        return kavram.terim.toLocaleLowerCase("tr").includes(aranan) ||
-               kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+        const metinUygun =
+            kavram.terim.toLocaleLowerCase("tr").includes(aranan) ||
+            kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+
+        const haftaUygun =
+            seciliHafta === null || kavram.hafta === seciliHafta;
+
+        return metinUygun && haftaUygun;
     });
 
     kartlariCiz(sonuc);
 
-    document.getElementById("durum").textContent =
-        sonuc.length + " kavram gösteriliyor";
-});
-let seciliHafta = null;
+    const durum = document.getElementById("durum");
 
-const dugmeler = document.querySelectorAll(".araclar button");
+    if (sonuc.length === 0) {
+        durum.textContent = "Aramanıza uygun kavram yok.";
+    } else {
+        durum.textContent = sonuc.length + " kavram gösteriliyor";
+    }
+}
+
+arama.addEventListener("input", filtrele);
 
 dugmeler.forEach(function(dugme) {
     dugme.addEventListener("click", function() {
@@ -83,14 +96,13 @@ dugmeler.forEach(function(dugme) {
             seciliHafta = Number(yazi.replace("Hafta ", ""));
         }
 
-        const sonuc = kavramlar.filter(function(kavram) {
-            return seciliHafta === null || kavram.hafta === seciliHafta;
+        dugmeler.forEach(function(d) {
+            d.classList.remove("secili");
         });
 
-        kartlariCiz(sonuc);
+        dugme.classList.add("secili");
 
-        document.getElementById("durum").textContent =
-            sonuc.length + " kavram gösteriliyor";
+        filtrele();
     });
 });
 kavramlariYukle();
