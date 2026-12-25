@@ -105,4 +105,15 @@ dugmeler.forEach(function(dugme) {
         filtrele();
     });
 });
+const tema = document.getElementById("tema");
+
+tema.addEventListener("click", function() {
+    document.body.classList.toggle("koyu");
+
+    if (document.body.classList.contains("koyu")) {
+        tema.textContent = "Açık Tema";
+    } else {
+        tema.textContent = "Koyu Tema";
+    }
+});
 kavramlariYukle();
