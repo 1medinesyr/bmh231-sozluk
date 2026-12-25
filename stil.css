@@ -63,3 +63,8 @@ footer {
     padding: 15px;
     margin-top: 20px;
 }
+.araclar button.secili {
+    background-color: #2878b5;
+    color: white;
+    border: 2px solid #165a8a;
+}
