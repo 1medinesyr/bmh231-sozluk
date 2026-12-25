@@ -68,3 +68,22 @@ footer {
     color: white !important;
     border: 2px solid #165a8a !important;
 }
+body.koyu {
+    background-color: #20232a;
+    color: white;
+}
+
+body.koyu .kart {
+    background-color: #30343d;
+    color: white;
+    border-color: #555;
+}
+
+body.koyu .araclar {
+    background-color: #30343d;
+    color: white;
+}
+
+body.koyu #durum {
+    color: white;
+}
