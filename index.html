@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BMH231 Kavram Sözlüğü - Medine Sayar</title>
     <link rel="stylesheet" href="stil.css">
+    <script src="betik.js" defer></script>
 </head>
 <body>
 
@@ -29,45 +30,9 @@
     <button>Hafta 10</button>
     <button>Hafta 11</button>
 </section>
+    <p id="durum">Kavramlar yükleniyor...</p>
 
-<main class="kartlar">
-
-    <article class="kart">
-        <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
-        <p class="etiket">Hafta 3</p>
-        <p>Alan adlarını IP adreslerine dönüştüren sistemdir.</p>
-        <p><strong>Örnek:</strong> Google'a girerken DNS kullanılır.</p>
-    </article>
-
-    <article class="kart">
-        <h2>HTTP <span class="ingilizce">HyperText Transfer Protocol</span></h2>
-        <p class="etiket">Hafta 3</p>
-        <p>İnternet üzerinde veri alışverişini sağlayan protokoldür.</p>
-        <p><strong>Örnek:</strong> Bir web sayfası açılırken HTTP isteği gönderilir.</p>
-    </article>
-
-    <article class="kart">
-        <h2>Git</h2>
-        <p class="etiket">Hafta 4</p>
-        <p>Sürümlerin takip edilmesini sağlayan versiyon kontrol sistemidir.</p>
-        <p><strong>Örnek:</strong> Kod değişikliklerini commit ederek kaydetmek.</p>
-    </article>
-
-    <article class="kart">
-        <h2>GitHub</h2>
-        <p class="etiket">Hafta 4</p>
-        <p>Git projelerinin çevrim içi saklanmasını sağlayan platformdur.</p>
-        <p><strong>Örnek:</strong> Projeyi GitHub deposuna yüklemek.</p>
-    </article>
-
-   <article class="kart">
-    <h2>JSON <span class="ingilizce">JavaScript Object Notation</span></h2>
-    <p class="etiket">Hafta 7</p>
-    <p>Verilerin düzenli şekilde saklanmasını ve aktarılmasını sağlayan bir veri formatıdır.</p>
-    <p><strong>Örnek:</strong> Bir API'den gelen veriler genellikle JSON formatındadır.</p>
-</article>
-</main>
-
+<main class="kartlar" id="kartlar"></main>
 <footer>
     <p>BMH231 Web Programlama - 16008125020 - 2026</p>
 </footer>
