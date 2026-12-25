@@ -11,6 +11,7 @@ async function kavramlariYukle() {
         }
 
         kavramlar = await yanit.json();
+        kartlariCiz(kavramlar);
 
         durum.textContent = kavramlar.length + " kavram gösteriliyor";
 
@@ -18,6 +19,40 @@ async function kavramlariYukle() {
         durum.textContent = "Kavramlar yüklenemedi.";
         console.error(hata);
     }
+} 
+function kartlariCiz(liste) {
+    const alan = document.getElementById("kartlar");
+    alan.innerHTML = "";
+
+    liste.forEach(function(kavram) {
+        const kart = document.createElement("article");
+        kart.className = "kart";
+
+        const baslik = document.createElement("h2");
+        baslik.textContent = kavram.terim;
+
+        const ingilizce = document.createElement("span");
+        ingilizce.className = "ingilizce";
+        ingilizce.textContent = " " + kavram.ingilizce;
+        baslik.appendChild(ingilizce);
+
+        const hafta = document.createElement("p");
+        hafta.className = "etiket";
+        hafta.textContent = "Hafta " + kavram.hafta;
+
+        const tanim = document.createElement("p");
+        tanim.textContent = kavram.tanim;
+
+        const ornek = document.createElement("p");
+        ornek.textContent = "Örnek: " + kavram.ornek;
+
+        kart.appendChild(baslik);
+        kart.appendChild(hafta);
+        kart.appendChild(tanim);
+        kart.appendChild(ornek);
+
+        alan.appendChild(kart);
+    });
 }
 
 kavramlariYukle();
